@@ -1,3 +1,5 @@
+> [TBIB Kotlin 2.5 JVM modules and MIT license](tbib/README.md)
+
 <div align="center">
  <h1> Easy Mapper (AutoMapper) <h1>
 </div>

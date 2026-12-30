@@ -1,5 +1,5 @@
 [versions]
-kotlin = "2.5.0"
+kotlin = "2.4.21"
 
 [libraries]
 ksp-api = { module = "com.google.devtools.ksp:symbol-processing-api", version = "2.3.9" }
